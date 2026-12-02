@@ -1,0 +1,37 @@
+[
+  {
+    "name": "itch.io",
+    "url": "https://itch.io",
+    "note": "Indie games store",
+    "color": "#FA5C5C",
+    "icon": "https://www.google.com/s2/favicons?domain=itch.io&sz=128"
+  },
+  {
+    "name": "Game Jolt",
+    "url": "https://gamejolt.com",
+    "note": "Indie games community",
+    "color": "#2F7D32",
+    "icon": "https://www.google.com/s2/favicons?domain=gamejolt.com&sz=128"
+  },
+  {
+    "name": "ModDB",
+    "url": "https://www.moddb.com",
+    "note": "Mods & indie games",
+    "color": "#B03A2E",
+    "icon": "https://www.google.com/s2/favicons?domain=moddb.com&sz=128"
+  },
+  {
+    "name": "Nexus Mods",
+    "url": "https://www.nexusmods.com",
+    "note": "Game mods",
+    "color": "#D98E2B",
+    "icon": "https://www.google.com/s2/favicons?domain=nexusmods.com&sz=128"
+  },
+  {
+    "name": "Humble Bundle",
+    "url": "https://www.humblebundle.com",
+    "note": "Game bundles & deals",
+    "color": "#3E4A5A",
+    "icon": "https://www.google.com/s2/favicons?domain=humblebundle.com&sz=128"
+  }
+]

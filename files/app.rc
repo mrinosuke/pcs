@@ -1,0 +1,31 @@
+#include "resource.h"
+
+IDI_APPICON ICON "icon.ico"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 6,7,0,0
+ PRODUCTVERSION 6,7,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName", "MR. INOSUKE"
+            VALUE "FileDescription", "PC Station - game launcher by MR. INOSUKE"
+            VALUE "FileVersion", "6.7.0"
+            VALUE "InternalName", "PCStation"
+            VALUE "OriginalFilename", "PCStation.exe"
+            VALUE "ProductName", "PC Station"
+            VALUE "ProductVersion", "6.7.0"
+            VALUE "LegalCopyright", "(C) MR. INOSUKE"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END

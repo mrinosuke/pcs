@@ -1,0 +1,22 @@
+[package]
+name = "pcstation-adblock-ffi"
+version = "1.0.0"
+edition = "2021"
+description = "Thin C FFI over Brave's adblock-rust engine (github.com/brave/adblock-rust) for PC Station"
+license = "MPL-2.0"
+
+[lib]
+crate-type = ["staticlib"]
+name = "pcstation_adblock"
+
+[dependencies]
+# Brave's open-source ad blocking engine. Path dependency: the build scripts
+# clone https://github.com/brave/adblock-rust into deps/adblock-rust
+# (pinned: v0.13.6, commit c4fb340e097c2e261dd6db61bd0b646ad8076b66).
+# default-features = false drops "single-thread" so the Engine stays
+# Send + Sync and can be shared between WebView2's callback threads.
+adblock = { path = "../../deps/adblock-rust", default-features = false, features = ["embedded-domain-resolver", "full-regex-handling"] }
+
+[profile.release]
+lto = true
+opt-level = 3

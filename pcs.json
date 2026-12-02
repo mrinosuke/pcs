@@ -1,0 +1,208 @@
+[
+  {
+    "name": "Grand Theft Auto V",
+    "url": "https://store.steampowered.com/app/271590",
+    "note": "Steam",
+    "icon": "https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg",
+    "links": [
+      {
+        "label": "Steam",
+        "url": "https://store.steampowered.com/app/271590"
+      },
+      {
+        "label": "Epic",
+        "url": "https://store.epicgames.com/browse?q=Grand+Theft+Auto+V"
+      }
+    ]
+  },
+  {
+    "name": "Red Dead Redemption 2",
+    "url": "https://store.steampowered.com/app/1174180",
+    "note": "Steam",
+    "icon": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg",
+    "links": [
+      {
+        "label": "Steam",
+        "url": "https://store.steampowered.com/app/1174180"
+      },
+      {
+        "label": "Epic",
+        "url": "https://store.epicgames.com/browse?q=Red+Dead+Redemption+2"
+      }
+    ]
+  },
+  {
+    "name": "Elden Ring",
+    "url": "https://store.steampowered.com/app/1245620",
+    "note": "Steam",
+    "icon": "https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg"
+  },
+  {
+    "name": "Cyberpunk 2077",
+    "url": "https://store.steampowered.com/app/1091500",
+    "note": "Steam",
+    "icon": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
+    "links": [
+      {
+        "label": "Steam",
+        "url": "https://store.steampowered.com/app/1091500"
+      },
+      {
+        "label": "Epic",
+        "url": "https://store.epicgames.com/browse?q=Cyberpunk+2077"
+      }
+    ]
+  },
+  {
+    "name": "Baldur's Gate 3",
+    "url": "https://store.steampowered.com/app/1086940",
+    "note": "Steam",
+    "icon": "https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/header.jpg"
+  },
+  {
+    "name": "The Witcher 3: Wild Hunt",
+    "url": "https://store.steampowered.com/app/292030",
+    "note": "Steam",
+    "icon": "https://cdn.cloudflare.steamstatic.com/steam/apps/292030/header.jpg",
+    "links": [
+      {
+        "label": "Steam",
+        "url": "https://store.steampowered.com/app/292030"
+      },
+      {
+        "label": "Epic",
+        "url": "https://store.epicgames.com/browse?q=The+Witcher+3"
+      }
+    ]
+  },
+  {
+    "name": "Hogwarts Legacy",
+    "url": "https://store.steampowered.com/app/990080",
+    "note": "Steam",
+    "icon": "https://cdn.cloudflare.steamstatic.com/steam/apps/990080/header.jpg",
+    "links": [
+      {
+        "label": "Steam",
+        "url": "https://store.steampowered.com/app/990080"
+      },
+      {
+        "label": "Epic",
+        "url": "https://store.epicgames.com/browse?q=Hogwarts+Legacy"
+      }
+    ]
+  },
+  {
+    "name": "God of War",
+    "url": "https://store.steampowered.com/app/1593500",
+    "note": "Steam",
+    "icon": "https://cdn.cloudflare.steamstatic.com/steam/apps/1593500/header.jpg",
+    "links": [
+      {
+        "label": "Steam",
+        "url": "https://store.steampowered.com/app/1593500"
+      },
+      {
+        "label": "Epic",
+        "url": "https://store.epicgames.com/browse?q=God+of+War"
+      }
+    ]
+  },
+  {
+    "name": "Marvel's Spider-Man Remastered",
+    "url": "https://store.steampowered.com/app/1817070",
+    "note": "Steam",
+    "icon": "https://cdn.cloudflare.steamstatic.com/steam/apps/1817070/header.jpg",
+    "links": [
+      {
+        "label": "Steam",
+        "url": "https://store.steampowered.com/app/1817070"
+      },
+      {
+        "label": "Epic",
+        "url": "https://store.epicgames.com/browse?q=Spider-Man+Remastered"
+      }
+    ]
+  },
+  {
+    "name": "Apex Legends",
+    "url": "https://store.steampowered.com/app/1172470",
+    "note": "Steam - Free",
+    "icon": "https://cdn.cloudflare.steamstatic.com/steam/apps/1172470/header.jpg",
+    "links": [
+      {
+        "label": "Steam",
+        "url": "https://store.steampowered.com/app/1172470"
+      },
+      {
+        "label": "Epic",
+        "url": "https://store.epicgames.com/browse?q=Apex+Legends"
+      }
+    ]
+  },
+  {
+    "name": "PUBG: Battlegrounds",
+    "url": "https://store.steampowered.com/app/578080",
+    "note": "Steam - Free",
+    "icon": "https://cdn.cloudflare.steamstatic.com/steam/apps/578080/header.jpg",
+    "links": [
+      {
+        "label": "Steam",
+        "url": "https://store.steampowered.com/app/578080"
+      },
+      {
+        "label": "Epic",
+        "url": "https://store.epicgames.com/browse?q=PUBG+Battlegrounds"
+      }
+    ]
+  },
+  {
+    "name": "EA SPORTS FC 25",
+    "url": "https://store.steampowered.com/app/2669320",
+    "note": "Steam",
+    "icon": "https://cdn.cloudflare.steamstatic.com/steam/apps/2669320/header.jpg",
+    "links": [
+      {
+        "label": "Steam",
+        "url": "https://store.steampowered.com/app/2669320"
+      },
+      {
+        "label": "Epic",
+        "url": "https://store.epicgames.com/browse?q=EA+SPORTS+FC+25"
+      }
+    ]
+  },
+  {
+    "name": "Call of Duty",
+    "url": "https://store.steampowered.com/search/?term=Call+of+Duty",
+    "note": "Steam",
+    "icon": "https://www.google.com/s2/favicons?domain=battle.net&sz=128",
+    "links": [
+      {
+        "label": "Steam",
+        "url": "https://store.steampowered.com/search/?term=Call+of+Duty"
+      },
+      {
+        "label": "Battle.net",
+        "url": "https://us.shop.battle.net/en-us/family/call-of-duty"
+      }
+    ]
+  },
+  {
+    "name": "Minecraft",
+    "url": "https://www.minecraft.net",
+    "note": "Official site",
+    "icon": "https://www.google.com/s2/favicons?domain=minecraft.net&sz=128"
+  },
+  {
+    "name": "Valorant",
+    "url": "https://playvalorant.com",
+    "note": "Official site - Free",
+    "icon": "https://www.google.com/s2/favicons?domain=playvalorant.com&sz=128"
+  },
+  {
+    "name": "Fortnite",
+    "url": "https://store.epicgames.com/p/fortnite",
+    "note": "Epic - Free",
+    "icon": "https://www.google.com/s2/favicons?domain=epicgames.com&sz=128"
+  }
+]
